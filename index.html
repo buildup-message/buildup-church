@@ -248,7 +248,7 @@
                 <div class="w-16 h-1 bg-indigo-600 mx-auto"></div>
             </div>
 
-            <div class="grid md:grid-cols-2 gap-12 mb-12">
+            <div class="grid gap-12 mb-12 max-w-3xl mx-auto"><!-- 갤러리 복원 시: md:grid-cols-2 로 되돌리고 hidden 제거 -->
                 <!-- 교회 소식 / 주간 묵상 (게시판 UI) -->
                 <div>
                     <div class="flex justify-between items-end mb-6">
@@ -257,17 +257,17 @@
                     </div>
                     <!-- 최신 글은 아래 스크립트가 각 목록 페이지에서 자동으로 읽어 온다 (아래 링크는 스크립트가 안 돌 때의 대체본) -->
                     <div id="latest-posts" class="bg-white rounded-lg shadow-sm divide-y">
-                        <a href="devotions/2026-11-22/index.html" class="p-4 flex justify-between hover:bg-gray-50 transition">
-                            <span class="font-medium text-indigo-900 hover:text-indigo-600">[주간 묵상] 말씀하실 때까지</span>
-                            <span class="text-gray-400 text-sm">2026.11.22</span>
+                        <a href="devotions/2026-11-29/index.html" class="p-4 flex justify-between hover:bg-gray-50 transition">
+                            <span class="font-medium text-indigo-900 hover:text-indigo-600">[주간 묵상] 물이 차오를 때</span>
+                            <span class="text-gray-400 text-sm">2026.11.29</span>
                         </a>
-                        <a href="bulletin/2026-11-22/index.html" class="p-4 flex justify-between hover:bg-gray-50 transition">
-                            <span class="font-medium text-indigo-900 hover:text-indigo-600">[주보] 11월 22일 인터넷 주보</span>
-                            <span class="text-gray-400 text-sm">2026.11.22</span>
+                        <a href="bulletin/2026-11-29/index.html" class="p-4 flex justify-between hover:bg-gray-50 transition">
+                            <span class="font-medium text-indigo-900 hover:text-indigo-600">[주보] 11월 29일 인터넷 주보</span>
+                            <span class="text-gray-400 text-sm">2026.11.29</span>
                         </a>
-                        <a href="family-worship/2026-11-22/index.html" class="p-4 flex justify-between hover:bg-gray-50 transition">
-                            <span class="font-medium text-indigo-900 hover:text-indigo-600">[가정예배] 11월 22일 가정예배서</span>
-                            <span class="text-gray-400 text-sm">2026.11.22</span>
+                        <a href="family-worship/2026-11-29/index.html" class="p-4 flex justify-between hover:bg-gray-50 transition">
+                            <span class="font-medium text-indigo-900 hover:text-indigo-600">[가정예배] 11월 29일 가정예배서</span>
+                            <span class="text-gray-400 text-sm">2026.11.29</span>
                         </a>
                     </div>
                     <script>
@@ -288,8 +288,8 @@
                     </script>
                 </div>
 
-                <!-- 갤러리 (행사 사진) -->
-                <div>
+                <!-- 갤러리 (행사 사진) — 사진 준비 전까지 숨김 -->
+                <div class="hidden">
                     <div class="flex justify-between items-end mb-6">
                         <h4 class="text-2xl font-bold text-indigo-900">공동체 갤러리</h4>
                     </div>
