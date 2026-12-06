@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>빌드업교회 주간묵상 - 발 붙일 곳 (2026.12.06)</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Pretendard -->
+    <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.8/dist/web/static/pretendard.css" />
+    <style>
+        body {
+            font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, system-ui, Roboto, sans-serif;
+            background-color: #fdfbf7;
+            color: #292524;
+            scroll-behavior: smooth;
+        }
+
+        /* 유틸리티 스타일 */
+        .wood-gradient { background: linear-gradient(135deg, #7b5e43 0%, #5a402a 100%); }
+        .emerald-gradient { background: linear-gradient(135deg, #10b981 0%, #059669 100%); }
+        .emerald-light-gradient { background: linear-gradient(180deg, #d1fae5 0%, #a7f3d0 100%); }
+
+        .card-shadow { box-shadow: 0 10px 25px -5px rgba(90, 64, 42, 0.08), 0 8px 10px -6px rgba(90, 64, 42, 0.04); }
+
+        .fade-in { animation: fadeIn 0.4s ease-out forwards; }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .highlight {
+            background: linear-gradient(180deg, rgba(255,255,255,0) 60%, rgba(16, 185, 129, 0.2) 60%);
+        }
+
+        .video-container {
+            position: relative;
+            padding-bottom: 56.25%; /* 16:9 ratio */
+            height: 0;
+            overflow: hidden;
+            border-radius: 0.75rem;
+        }
+        .video-container iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+        }
+    </style>
+</head>
+<body class="antialiased pb-12 flex flex-col min-h-screen">
+
+    <!-- 상단 글로벌 네비게이션 -->
+    <nav class="fixed w-full bg-white/95 backdrop-blur-md shadow-sm z-50">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="flex justify-between items-center py-3">
+                <a href="../../index.html" class="text-xl font-bold text-indigo-900 flex items-center gap-2">
+                    <span>빌드업교회</span>
+                </a>
+                <div class="flex items-center space-x-4 text-sm font-semibold">
+                    <a href="../index.html" class="text-stone-600 hover:text-indigo-600 transition flex items-center gap-1">
+                        <i class="fas fa-list-ul"></i> 묵상 목록
+                    </a>
+                    <a href="../../index.html" class="text-stone-600 hover:text-indigo-600 transition hidden sm:inline-block">
+                        교회 홈
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 메인 컨테이너 -->
+    <main class="max-w-2xl mx-auto w-full bg-white min-h-screen card-shadow sm:rounded-2xl mt-16 sm:mt-20 overflow-hidden relative flex-grow">
+
+        <!-- 메인 목록 뷰 -->
+        <div id="home-view" class="block fade-in">
+            <!-- Header -->
+            <header class="wood-gradient text-white p-8 text-center relative overflow-hidden">
+                <div class="absolute inset-0 opacity-10 bg-[url('https://www.transparenttextures.com/patterns/stardust.png')]"></div>
+                <div class="relative z-10">
+                    <div class="flex justify-center items-center gap-2 mb-3">
+                        <span class="inline-block py-1 px-3 rounded-full bg-white/20 text-xs font-semibold tracking-wider text-amber-50 backdrop-blur-sm">
+                            2026.12.06 주일 설교 묵상
+                        </span>
+                    </div>
+                    <h1 class="text-3xl sm:text-4xl font-bold leading-tight mb-3 break-keep">
+                        발 붙일 곳
+                    </h1>
+                    <p class="text-amber-100/90 text-sm sm:text-base font-light break-keep max-w-lg mx-auto">
+                        하나님 밖에는 발 붙일 곳이 없습니다. 나를 기억하시는 주님 품 안에 머무는 대강절 둘째 주
+                    </p>
+                </div>
+            </header>
+
+            <div class="p-6 sm:p-8 space-y-10">
+
+                <!-- 주일 설교 다시보기 -->
+                <section class="space-y-4">
+                    <h2 class="text-lg font-bold text-stone-800 flex items-center gap-2">
+                        <i class="fas fa-book-open text-amber-600"></i> 주일 설교 말씀
+                    </h2>
+                    
+                    <div class="bg-stone-50 p-4 rounded-xl border border-stone-200 text-sm text-stone-600 leading-relaxed break-keep">
+                        <span class="font-bold text-amber-800">본문:</span> 창세기 8:1-12 (개역개정) · 설교자: 황성현 목사<br><br>
+                        홍수가 땅을 덮은 지 백오십 일, 하나님이 노아를 기억하셨습니다. 잊고 있다가 생각나신 것이 아니라 약속하신 말씀을 붙들고 일하기 시작하신 것입니다. 하나님은 처음 창조 때처럼 바람을 보내 물을 물러가게 하셨고, 방주는 노아가 보기도 전에 이미 아라랏 산에 닿아 있었습니다. 노아가 내보낸 까마귀는 방주 주변을 맴돌았지만, 비둘기는 발 붙일 곳을 찾지 못하고 노아에게로 돌아왔습니다. 노아는 손을 내밀어 지친 비둘기를 품 안으로 받아들였습니다. 하나님 밖에는 발 붙일 곳이 없습니다. 그 쉴 곳 없는 자리에 예수님이 우리 대신 서셨기에, 하나님은 우리를 예수님 안에서 기억하십니다. 다른 곳에 마음 두지 않고, 주님이 하실 일을 기다리며 주님 품 안에 머무는 한 주를 걸어갑니다.
+                    </div>
+                </section>
+
+                
+
+                <!-- 주일 설교 슬라이드 -->
+                <section class="bg-white rounded-2xl p-6 border border-stone-200/60 shadow-sm relative overflow-hidden">
+                    <div class="flex items-center justify-between mb-4">
+                        <h2 class="text-lg font-bold text-stone-800 flex items-center gap-2">
+                            <i class="fas fa-images text-amber-600"></i> 주일 설교 슬라이드
+                        </h2>
+                        <div id="slide-counter" class="text-xs font-bold px-3 py-1 bg-stone-100 text-stone-600 rounded-full">
+                            1 / 20
+                        </div>
+                    </div>
+
+                    <div class="relative w-full aspect-video bg-[#4f4339] rounded-xl overflow-hidden shadow-inner flex items-center justify-center group">
+                        <!-- 슬라이드 이미지 -->
+                        <img id="slide-image" src="slide1.png" class="w-full h-full object-contain transition-opacity duration-200" alt="설교 슬라이드">
+
+                        <!-- 왼쪽 화살표 -->
+                        <button onclick="prevSlide()" class="absolute left-2 sm:left-3 top-1/2 -translate-y-1/2 w-10 h-10 bg-black/40 hover:bg-black/70 text-white rounded-full flex items-center justify-center backdrop-blur-sm transition-all z-10 shadow-md" aria-label="이전 슬라이드">
+                            <i class="fas fa-chevron-left"></i>
+                        </button>
+
+                        <!-- 오른쪽 화살표 -->
+                        <button onclick="nextSlide()" class="absolute right-2 sm:right-3 top-1/2 -translate-y-1/2 w-10 h-10 bg-black/40 hover:bg-black/70 text-white rounded-full flex items-center justify-center backdrop-blur-sm transition-all z-10 shadow-md" aria-label="다음 슬라이드">
+                            <i class="fas fa-chevron-right"></i>
+                        </button>
+                    </div>
+                    <p class="text-xs text-stone-400 text-center mt-3"><i class="fas fa-hand-pointer mr-1"></i> 좌우 화살표를 눌러 슬라이드를 넘겨보세요.</p>
+                </section>
+
+                <!-- 매일의 안식 안내 -->
+                <section class="bg-[#fbf9f6] rounded-2xl p-6 border border-stone-200/60">
+                    <div class="flex items-center gap-3 mb-4">
+                        <div class="w-8 h-8 rounded-full wood-gradient flex items-center justify-center text-white shadow-sm">
+                            <i class="fas fa-leaf text-sm"></i>
+                        </div>
+                        <h2 class="text-lg font-bold text-stone-800">매일 이렇게 새로워지세요</h2>
+                    </div>
+                    <ul class="space-y-4 text-sm text-stone-600">
+                        <li class="flex gap-3">
+                            <span class="text-emerald-600 font-bold mt-0.5"><i class="fas fa-check"></i></span>
+                            <span><strong>기억하시는 하나님 믿기:</strong> 형편이 그대로여도 하나님은 나를 잊지 않으시고 말씀대로 일하고 계심을 믿습니다.</span>
+                        </li>
+                        <li class="flex gap-3">
+                            <span class="text-emerald-600 font-bold mt-0.5"><i class="fas fa-check"></i></span>
+                            <span><strong>다른 곳에 마음 두지 않기:</strong> 통장·사람·휴대폰보다 먼저 주님께 마음을 내려놓습니다.</span>
+                        </li>
+                        <li class="flex gap-3">
+                            <span class="text-emerald-600 font-bold mt-0.5"><i class="fas fa-check"></i></span>
+                            <span><strong>바라며 기다리기:</strong> 할 일을 하되 결과는 하나님께 맡기고, 주님이 일하시는 흔적을 찾습니다.</span>
+                        </li>
+                        <li class="flex gap-3">
+                            <span class="text-emerald-600 font-bold mt-0.5"><i class="fas fa-check"></i></span>
+                            <span><strong>저녁마다 감람나무 잎 찾기:</strong> 하루를 닫으며 하나님이 나를 기억하셨다는 증거 하나를 찾아 감사합니다.</span>
+                        </li>
+                    </ul>
+                </section>
+
+                <!-- 요일별 묵상 리스트 -->
+                <section>
+                    <h2 class="text-xl font-bold text-stone-800 mb-5 pl-2 border-l-4 border-emerald-500">요일별 묵상 여정</h2>
+                    <div class="grid grid-cols-1 gap-3" id="day-list">
+                        <!-- JS로 요일별 카드 동적 생성 -->
+                    </div>
+                </section>
+
+            </div>
+        </div>
+
+        <!-- 개별 요일 묵상 뷰 -->
+        <div id="daily-view" class="hidden fade-in bg-white min-h-screen">
+            <!-- Top Nav -->
+            <div class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-stone-100 p-4 flex items-center justify-between shadow-sm">
+                <button onclick="goHome()" class="text-stone-500 hover:text-stone-800 flex items-center gap-2 font-medium transition-colors">
+                    <i class="fas fa-arrow-left"></i> 목록으로
+                </button>
+                <div id="daily-badge" class="text-xs font-bold px-3 py-1 bg-emerald-100 text-emerald-700 rounded-full">
+                    월요일
+                </div>
+            </div>
+
+            <div class="p-6 sm:p-8 space-y-8 pb-20">
+                <!-- 제목 영역 -->
+                <div class="text-center space-y-3 mt-4">
+                    <h1 id="daily-title" class="text-2xl sm:text-3xl font-bold text-stone-800 break-keep leading-tight">제목</h1>
+                    <p id="daily-passage-ref" class="text-emerald-600 font-medium"><i class="fas fa-bible mr-1"></i> 성경구절</p>
+                </div>
+
+                <!-- 1. 본문 말씀 -->
+                <div class="bg-[#fbf9f6] rounded-2xl p-6 border-l-4 border-amber-700 shadow-sm relative">
+                    <div class="absolute -top-3 -left-3 w-8 h-8 rounded-full wood-gradient text-white flex items-center justify-center shadow">
+                        <i class="fas fa-quote-left text-xs"></i>
+                    </div>
+                    <h3 class="text-sm font-bold text-stone-500 mb-3">본문 말씀</h3>
+                    <div id="daily-passage-text" class="text-stone-800 text-lg leading-relaxed break-keep font-serif space-y-1.5"></div>
+                </div>
+
+                <!-- 2. 배경 및 해석 -->
+                <div class="space-y-4">
+                    <h3 class="text-lg font-bold text-stone-800 flex items-center gap-2">
+                        <i class="fas fa-lightbulb text-amber-600"></i> 말씀의 배경과 해석
+                    </h3>
+                    <div class="bg-white border border-stone-200 rounded-xl p-5 text-stone-600 leading-relaxed text-sm break-keep space-y-4">
+                        <p id="daily-background"></p>
+                        <hr class="border-stone-100">
+                        <p id="daily-interpretation"></p>
+                    </div>
+                </div>
+
+                <!-- 2.5 묵상을 돕는 이야기 -->
+                <div class="bg-amber-50/60 rounded-2xl p-6 border border-amber-200/60 shadow-sm relative overflow-hidden">
+                    <div class="absolute -right-4 -bottom-4 text-amber-500/10 text-6xl">
+                        <i class="fas fa-book-open"></i>
+                    </div>
+                    <h3 class="text-md font-bold text-amber-800 mb-3 flex items-center gap-2 relative z-10">
+                        <i class="fas fa-seedling text-amber-600"></i> 묵상을 돕는 이야기
+                    </h3>
+                    <p id="daily-illustration" class="text-stone-700 leading-relaxed text-sm break-keep relative z-10 font-medium"></p>
+                </div>
+
+                <!-- 3. 깊은 묵상 질문 -->
+                <div class="emerald-light-gradient rounded-2xl p-6 border border-emerald-200 shadow-inner">
+                    <h3 class="text-lg font-bold text-emerald-800 mb-4 flex items-center gap-2">
+                        <i class="fas fa-water text-emerald-600"></i> 오늘, 나에게 묻는 질문
+                    </h3>
+                    <p id="daily-question" class="text-emerald-900 font-medium text-lg leading-relaxed break-keep text-center py-4 italic"></p>
+                </div>
+
+                <!-- 4. 핵심 요약 -->
+                <div class="flex flex-col items-center justify-center text-center p-6 bg-stone-50 rounded-2xl border border-stone-200 border-dashed">
+                    <div class="w-10 h-10 rounded-full bg-amber-100 flex items-center justify-center text-amber-600 mb-3">
+                        <i class="fas fa-key"></i>
+                    </div>
+                    <h3 class="text-sm font-bold text-stone-500 mb-2">오늘의 묵상 요약</h3>
+                    <p id="daily-summary" class="text-stone-800 font-bold break-keep highlight inline"></p>
+                </div>
+
+                <!-- 5. 결단 및 기도 -->
+                <div class="wood-gradient rounded-2xl p-6 text-amber-50 shadow-md">
+                    <h3 class="text-lg font-bold text-white mb-4 flex items-center gap-2">
+                        <i class="fas fa-hands-praying text-amber-200"></i> 오늘의 결단과 기도
+                    </h3>
+                    <div class="space-y-4">
+                        <div class="bg-white/10 rounded-lg p-4 border border-white/20">
+                            <h4 class="text-amber-200 text-xs font-bold mb-1">오늘의 실천(Check)</h4>
+                            <p id="daily-action" class="text-sm leading-relaxed break-keep"></p>
+                        </div>
+                        <div class="bg-white/10 rounded-lg p-4 border border-white/20">
+                            <h4 class="text-amber-200 text-xs font-bold mb-1">오늘의 기도</h4>
+                            <p id="daily-prayer" class="text-sm leading-relaxed break-keep"></p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 완료 버튼 -->
+                <button onclick="markAsCompleted()" id="btn-complete" class="w-full py-4 rounded-xl font-bold text-lg transition-all shadow-md flex items-center justify-center gap-2 emerald-gradient text-white hover:opacity-90">
+                    <i class="fas fa-check-circle"></i> 오늘의 묵상 완료하기
+                </button>
+            </div>
+        </div>
+    </main>
+
+    <!-- 푸터 -->
+    <footer class="bg-gray-900 text-gray-400 py-8 text-center text-sm mt-auto">
+        <div class="max-w-6xl mx-auto px-4">
+            <h2 class="text-lg font-bold text-white mb-1">빌드업교회</h2>
+            <p class="text-xs text-gray-500">© 2026 Build-Up Church. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // 이 주차의 묵상 데이터
+        const DEVOTION_KEY = 'buildup_devotion_completed_2026_12_06';
+
+        const devotionals = [
+    {
+        "day": "월",
+        "title": "나는 너를 잊지 아니할 것이라",
+        "passageRef": "이사야 49장 15~16절",
+        "passageVerses": [
+            [
+                15,
+                "여인이 어찌 그 젖 먹는 자식을 잊겠으며 자기 태에서 난 아들을 긍휼히 여기지 않겠느냐 그들은 혹시 잊을지라도 나는 너를 잊지 아니할 것이라"
+            ],
+            [
+                16,
+                "내가 너를 내 손바닥에 새겼고 너의 성벽이 항상 내 앞에 있나니"
+            ]
+        ],
+        "background": "이사야 49장은 바벨론에 포로로 끌려간 하나님의 백성을 향한 말씀입니다. 성전은 무너졌고 예루살렘 성벽은 허물어졌습니다. 바로 앞 14절에서 시온은 이렇게 탄식합니다. \"여호와께서 나를 버리시며 주께서 나를 잊으셨다.\" 오랜 포로 생활 속에서 하나님의 백성은 하나님이 자기들을 잊으셨다고 생각했습니다.",
+        "interpretation": "하나님은 그 탄식에 세상에서 가장 잊기 어려운 관계로 대답하십니다. 젖 먹는 아기를 둔 어머니입니다. 어머니가 아기를 잊는다는 것은 상상하기 어렵습니다. 그런데 하나님은 \"그들은 혹시 잊을지라도 나는 너를 잊지 아니할 것이라\"고 하십니다. 사람의 사랑 가운데 가장 깊은 사랑도 하나님의 기억에는 미치지 못한다는 말씀입니다.\n\n창세기 8장 1절의 \"하나님이 노아를 기억하사\"도 같은 뜻입니다. 잊고 있다가 갑자기 생각났다는 말이 아닙니다. 약속하신 말씀을 붙들고 일하신다는 뜻입니다. 하나님은 홍수 전에 \"너와는 내가 내 언약을 세우리니\"(창 6:18) 하셨고, 그 약속대로 바람을 보내 물을 줄이셨습니다. 16절은 \"내가 너를 내 손바닥에 새겼고\"라고 합니다. 이 말씀은 예수 그리스도의 못 박힌 손에서 가장 분명하게 보입니다. 하나님은 우리를 예수님 안에서 기억하십니다.",
+        "illustration": "시험을 앞둔 학생이 손바닥에 중요한 공식을 적어 두는 것을 본 적이 있을 것입니다. 손바닥은 하루에도 수십 번 눈에 들어오는 곳이기 때문입니다. 그런데 펜으로 쓴 글씨는 손을 몇 번 씻으면 지워집니다. 하나님은 우리 이름을 펜으로 쓰지 않으시고 \"새기셨다\"고 하십니다. 지워지지 않는 기억입니다.",
+        "question": "요즘 \"하나님도 나를 잊으셨나 보다\" 하고 생각한 순간이 있었습니까? 그 생각은 하나님의 말씀에서 온 것입니까, 아니면 지금 내 눈에 보이는 형편에서 온 것입니까?",
+        "summary": "하나님은 우리를 잊지 않으십니다. 약속하신 말씀을 붙들고 일하시며, 우리를 예수님의 못 박힌 손에 새기셨습니다.",
+        "action": "오늘 하루 마음이 무너지는 순간에 이사야 49장 15절 끝부분을 소리 내어 읽어 보십시오. \"나는 너를 잊지 아니할 것이라.\" 그리고 \"하나님, 오늘도 저를 잊지 않으셨지요\" 하고 짧게 말씀드리십시오.",
+        "prayer": "저를 잊지 않으시는 하나님, 형편이 바뀌지 않으면 주님이 저를 잊으셨다고 생각할 때가 많았습니다. 저를 손바닥에 새기신 주님, 예수님의 손을 바라보며 주님의 기억을 믿게 하소서."
+    },
+    {
+        "day": "화",
+        "title": "고통 소리를 들으시고",
+        "passageRef": "출애굽기 2장 23~24절",
+        "passageVerses": [
+            [
+                23,
+                "여러 해 후에 애굽 왕은 죽었고 이스라엘 자손은 고된 노동으로 말미암아 탄식하며 부르짖으니 그 고된 노동으로 말미암아 부르짖는 소리가 하나님께 상달된지라"
+            ],
+            [
+                24,
+                "하나님이 그들의 고통 소리를 들으시고 하나님이 아브라함과 이삭과 야곱에게 세운 그의 언약을 기억하사"
+            ]
+        ],
+        "background": "요셉의 시대가 지나고 애굽에는 요셉을 알지 못하는 왕이 일어났습니다. 이스라엘 자손은 노예가 되어 벽돌을 굽고 성을 쌓았습니다. 사내아이가 태어나면 나일 강에 던지라는 명령까지 내려졌습니다. 그렇게 \"여러 해\"가 흘렀습니다. 하나님은 아무 말씀도 하지 않으시는 것 같았습니다.",
+        "interpretation": "그러나 23절 끝은 이렇게 말합니다. \"부르짖는 소리가 하나님께 상달된지라.\" 그리고 24절은 창세기 8장 1절과 같은 말로 이어집니다. \"그의 언약을 기억하사.\" 하나님은 아브라함에게 하신 약속을 잊지 않으셨습니다. 그리고 바로 다음 장에서 모세를 부르십니다.\n\n주일 말씀에서 들은 것처럼, 노아에게 바람을 보내 물을 물러가게 하신 하나님이 홍해에서도 \"큰 동풍이 밤새도록 바닷물을 물러가게\"(출 14:21) 하셨습니다. 하나님의 일은 언제나 우리 눈보다 먼저 시작됩니다. 방주는 일곱째 달에 이미 아라랏 산에 닿았지만 노아는 열째 달에야 산봉우리를 보았습니다. 보이지 않는 시간에도 하나님은 일하고 계셨습니다.",
+        "illustration": "겨울 들판은 아무것도 없는 빈 땅처럼 보입니다. 그러나 농부는 압니다. 땅속에서는 이미 보리 뿌리가 자라고 있다는 것을요. 봄이 와서 싹이 올라올 때 시작되는 것이 아닙니다. 보이지 않는 겨울 동안 이미 시작된 일이 봄에 드러나는 것입니다.",
+        "question": "몇 년째 같은 기도를 드리는데 아무 변화가 없는 것 같은 일이 있습니까? 그 기도가 하나님께 \"상달되었다\"는 말씀을 믿고 있습니까?",
+        "summary": "하나님은 침묵하시는 것 같은 시간에도 우리의 부르짖음을 들으시고 언약을 기억하십니다. 하나님의 일은 우리 눈보다 먼저 시작됩니다.",
+        "action": "오래 드려 온 기도 제목 하나를 종이에 적고, 그 밑에 \"하나님이 들으셨다\"(출 2:24)라고 써 보십시오. 오늘은 그 기도를 다시 드리며, 결과를 하나님께 맡긴다고 고백하십시오.",
+        "prayer": "고통 소리를 들으시는 하나님, 주님이 일하지 않으시는 것 같아 지친 마음을 아십니다. 제 눈에 보이지 않아도 주님은 언약대로 일하고 계심을 믿습니다. 기다리는 동안 제 마음을 지켜 주소서."
+    },
+    {
+        "day": "수",
+        "title": "발바닥이 쉴 곳",
+        "passageRef": "마태복음 11장 28~29절",
+        "passageVerses": [
+            [
+                28,
+                "수고하고 무거운 짐 진 자들아 다 내게로 오라 내가 너희를 쉬게 하리라"
+            ],
+            [
+                29,
+                "나는 마음이 온유하고 겸손하니 나의 멍에를 메고 내게 배우라 그리하면 너희 마음이 쉼을 얻으리니"
+            ]
+        ],
+        "background": "창세기 8장 9절은 \"비둘기가 발 붙일 곳을 찾지 못하고 방주로 돌아와\"라고 합니다. \"발 붙일 곳\"은 직역하면 \"그 발바닥이 쉴 곳\"입니다. 모세는 하나님을 떠난 이스라엘에게 \"네 발바닥이 쉴 곳도 얻지 못하고\"(신 28:65)라고 경고했습니다. 하나님 밖에는 발 붙일 곳이 없다는 말씀입니다. 예수님은 바로 그 쉼을 주시겠다고 우리를 부르십니다.",
+        "interpretation": "까마귀는 방주 주변을 맴돌았습니다. 떠다니는 것 위에도 앉아 버텼지만 노아에게 아무 소식도 가져오지 못했습니다. 비둘기는 쉴 곳이 없자 \"그에게로\", 노아에게로 돌아왔습니다. 맴도는 것과 돌아오는 것은 다릅니다.\n\n우리도 통장 잔고 위에, 사람들의 인정 위에, 밤늦게 넘기는 휴대폰 화면 위에 발을 붙여 보려 합니다. 잠깐 좋았지만 발밑은 물이었습니다. 하나님 없이 쉬어 보려는 것, 성경은 그것을 죄라고 부릅니다. 예수님은 그런 우리에게 \"다 내게로 오라\"고 하십니다. 쉼은 어떤 장소나 물건에서 오지 않고 예수님께로 돌아가는 데서 옵니다.",
+        "illustration": "새벽까지 휴대폰을 붙들고 영상을 넘겨 본 다음 날 아침을 떠올려 보십시오. 분명 쉬려고 한 일인데 몸은 더 무겁고 마음은 더 허전합니다. 쉬는 것 같았지만 실제로는 쉬지 못한 것입니다. 무엇 위에 마음을 내려놓느냐가 쉼을 결정합니다.",
+        "question": "나는 요즘 어디에 마음을 두고 발을 붙이려 해 왔습니까? 주일에는 교회 근처를 오가다가 월요일이면 다시 다른 것 위에 마음을 두고 있지는 않습니까?",
+        "summary": "하나님 밖에는 발 붙일 곳이 없습니다. 예수님은 맴도는 우리를 부르시고, 돌아오는 사람에게 참된 쉼을 주십니다.",
+        "action": "오늘 습관처럼 손이 가는 것(휴대폰, 통장 앱, 다른 사람의 반응) 하나를 정해 보십시오. 그것에 손이 갈 때마다 먼저 \"주님, 제 쉼은 주님께 있습니다\" 하고 한 번 고백하십시오.",
+        "prayer": "쉼을 주시는 예수님, 주님 밖에서 쉴 곳을 찾아 헤맨 저를 용서해 주소서. 까마귀처럼 맴돌지 않고 비둘기처럼 주님께로 돌아가게 하소서. 주님 안에서 제 마음이 쉼을 얻게 하소서."
+    },
+    {
+        "day": "목",
+        "title": "파수꾼이 아침을 기다림보다",
+        "passageRef": "시편 130편 5~7절",
+        "passageVerses": [
+            [
+                5,
+                "나 곧 내 영혼은 여호와를 기다리며 나는 주의 말씀을 바라는도다"
+            ],
+            [
+                6,
+                "파수꾼이 아침을 기다림보다 내 영혼이 주를 더 기다리나니 참으로 파수꾼이 아침을 기다림보다 더하도다"
+            ],
+            [
+                7,
+                "이스라엘아 여호와를 바랄지어다 여호와께서는 인자하심과 풍성한 속량이 있음이라"
+            ]
+        ],
+        "background": "시편 130편은 \"여호와여 내가 깊은 곳에서 주께 부르짖었나이다\"(1절)로 시작합니다. 시인은 자기 죄의 무게를 알고 있습니다. \"주께서 죄악을 지켜보실진대 주여 누가 서리이까\"(3절). 그런데 그는 절망에 머물지 않고 하나님을 기다리는 자리로 나아갑니다.",
+        "interpretation": "창세기 8장 10절과 12절에는 \"또 칠 일을 기다려\"가 두 번 나옵니다. 이 \"기다리다\"는 그냥 시간을 버틴다는 말이 아니라 \"소망하며 기다리다\", \"바라다\"라는 말입니다. 시편 130편 7절의 \"여호와를 바랄지어다\"와 같은 말입니다. 노아의 기다림은 하나님을 바라는 기다림이었습니다.\n\n그 기다림 속에서 하나님은 조금씩 보여 주셨습니다. 첫 번째 비둘기는 쉴 곳이 없어 돌아왔고, 두 번째 비둘기는 감람나무 새 잎을 물고 왔고, 세 번째 비둘기는 돌아오지 않았습니다. 그래도 노아는 하나님이 \"나오라\"(창 8:16) 하실 때까지 방주 안에 머물렀습니다. 기다리는 근거는 내 형편이 아니라 \"인자하심과 풍성한 속량\"이 있으신 하나님입니다.",
+        "illustration": "밤새 성벽 위에서 망을 보는 파수꾼에게 가장 긴 시간은 동트기 직전입니다. 그러나 파수꾼은 아침이 올지 안 올지 의심하지 않습니다. 해가 뜬다는 것을 알기 때문입니다. 시인은 자기 영혼이 그보다 더 간절히, 그리고 그보다 더 확실하게 주님을 기다린다고 말합니다.",
+        "question": "지금 내가 기다리고 있는 것은 무엇입니까(회복, 일자리, 돌아올 가족)? 나는 그 결과만 기다리고 있습니까, 아니면 하나님을 바라며 기다리고 있습니까?",
+        "summary": "성도의 기다림은 헛된 버팀이 아니라 하나님을 바라는 기다림입니다. 할 일을 하되 결과는 하나님께 맡기고, 주님이 일하시는 흔적을 찾습니다.",
+        "action": "내가 기다리고 있는 일 하나를 정하고, 그 일을 위해 오늘 할 수 있는 작은 일 하나를 하십시오. 그리고 저녁에 \"결과는 주님께 맡깁니다\" 하고 기도하십시오.",
+        "prayer": "인자하심과 풍성한 속량이 있으신 하나님, 기다림이 길어지면 조급해지고 지칩니다. 파수꾼이 아침을 기다리듯 주님을 바라게 하소서. 주님이 일하시는 작은 흔적을 보는 눈을 열어 주소서."
+    },
+    {
+        "day": "금",
+        "title": "나도 너희를 보내노라",
+        "passageRef": "요한복음 20장 21절",
+        "passageVerses": [
+            [
+                21,
+                "예수께서 또 이르시되 너희에게 평강이 있을지어다 아버지께서 나를 보내신 것 같이 나도 너희를 보내노라"
+            ]
+        ],
+        "background": "예수님이 부활하신 날 저녁, 제자들은 유대인들을 두려워하여 문을 닫고 모여 있었습니다(요 20:19). 스승을 버리고 도망쳤던 사람들입니다. 그런 제자들 가운데 부활하신 예수님이 서셔서 먼저 \"평강이 있을지어다\" 하셨습니다.",
+        "interpretation": "예수님은 두려워 숨어 있던 제자들을 나무라지 않으셨습니다. 노아가 지쳐 돌아온 비둘기에게 손을 내밀어 받아들였듯이(창 8:9), 예수님은 먼저 평강을 주시고 못 자국 난 손을 보여 주셨습니다(요 20:20). 그리고 그 평강을 안고 다시 세상으로 보내셨습니다.\n\n비둘기는 칠 일마다 노아에게 돌아와 쉬고, 다시 세상으로 나갔습니다. 우리 모습과 닮았습니다. 한 주 동안 세상에서 지친 우리가 주일에 주님께 돌아와 쉬고, 그 쉼을 안고 다시 보냄을 받습니다. 우리를 보내시는 힘은 우리의 열심이 아니라 먼저 받은 평강입니다.",
+        "illustration": "휴대폰은 밤새 충전기에 꽂혀 있어야 다음 날 하루를 버팁니다. 충전하지 않고 계속 쓰기만 하면 결국 꺼집니다. 그렇다고 충전기에만 꽂아 두려고 휴대폰을 사는 사람도 없습니다. 주님께 돌아와 쉬는 것과 세상으로 보냄 받는 것은 함께 갑니다.",
+        "question": "이번 주 나는 주님께 돌아와 쉰 적이 있습니까? 그리고 내가 보냄 받은 자리(가정, 일터, 학교)는 어디입니까?",
+        "summary": "주님은 지쳐 돌아온 우리를 먼저 받아 주시고 평강을 주십니다. 그리고 그 평강을 안고 다시 세상으로 보내십니다.",
+        "action": "오늘 내가 보냄 받은 자리에서 만나는 한 사람에게 따뜻한 말 한마디를 건네십시오. 그 전에 \"주님, 주님이 주신 평강을 안고 갑니다\" 하고 기도하십시오.",
+        "prayer": "평강을 주시는 예수님, 두려워 숨어 있던 제자들에게 먼저 찾아오셨듯이 지친 저에게도 찾아와 주소서. 주님께 돌아와 쉬고, 주님이 보내시는 자리로 다시 나아가게 하소서."
+    },
+    {
+        "day": "토",
+        "title": "나를 기억하소서",
+        "passageRef": "누가복음 23장 42~43절",
+        "passageVerses": [
+            [
+                42,
+                "이르되 예수여 당신의 나라에 임하실 때에 나를 기억하소서 하니"
+            ],
+            [
+                43,
+                "예수께서 이르시되 내가 진실로 네게 이르노니 오늘 네가 나와 함께 낙원에 있으리라 하시니라"
+            ]
+        ],
+        "background": "예수님은 두 강도 사이에서 십자가에 못 박히셨습니다. 한 강도는 예수님을 비방했지만, 다른 강도는 그를 꾸짖으며 말했습니다. \"우리는 우리가 행한 일에 상당한 보응을 받는 것이니 이에 당연하거니와 이 사람이 행한 것은 옳지 않은 것이 없느니라\"(눅 23:41). 그리고 예수님께 기억해 달라고 부탁했습니다.",
+        "interpretation": "그 강도는 기억될 자격이 하나도 없는 사람이었습니다. 내세울 선행도, 고칠 시간도 없었습니다. 그런데 예수님은 \"오늘 네가 나와 함께 낙원에 있으리라\"고 대답하셨습니다.\n\n어떻게 그럴 수 있었습니까? 바로 그 십자가에서 예수님이 \"나의 하나님, 나의 하나님, 어찌하여 나를 버리셨나이까\"(마 27:46) 부르짖으셨기 때문입니다. 하나님 밖에서 쉴 곳을 찾아 헤맨 우리의 죄 때문에, 예수님이 하나님께 버림받은 자리, 쉴 곳 하나 없는 자리에 대신 서셨습니다. 그래서 하나님은 우리를 예수님 안에서 기억하십니다. 우리는 다시는 하나님께 잊히지 않습니다.",
+        "illustration": "병원에서 오랫동안 의식 없이 누워 있던 사람이 깨어나 가장 먼저 묻는 말이 \"누가 왔었어?\"라고 합니다. 내가 아무것도 할 수 없던 시간에도 누군가 나를 기억하고 찾아왔다는 것이 큰 위로가 되기 때문입니다. 우리가 아무것도 할 수 없을 때 예수님은 우리를 기억하시고 우리 자리에 대신 서셨습니다.",
+        "question": "나는 하나님께 기억될 자격이 있어야 한다고 생각하고 있지는 않습니까? 내 공로가 아니라 예수님 때문에 기억된다는 사실은 오늘 내게 어떤 위로가 됩니까?",
+        "summary": "예수님은 버림받은 자리에 대신 서셨습니다. 그래서 자격 없는 우리가 예수님 안에서 기억되고, 다시는 하나님께 잊히지 않습니다.",
+        "action": "오늘 잠들기 전 강도의 기도를 내 기도로 드려 보십시오. \"예수님, 저를 기억하소서.\" 그리고 누가복음 23장 43절을 읽으며 예수님의 대답을 들으십시오.",
+        "prayer": "저를 대신하여 버림받으신 예수님, 기억될 자격이 없는 저를 주님 안에서 기억해 주셔서 감사합니다. 제 공로가 아니라 주님의 십자가를 붙들고 오늘을 살게 하소서."
+    },
+    {
+        "day": "주일",
+        "title": "안식할 때가 남아 있도다",
+        "passageRef": "히브리서 4장 9~10절",
+        "passageVerses": [
+            [
+                9,
+                "그런즉 안식할 때가 하나님의 백성에게 남아 있도다"
+            ],
+            [
+                10,
+                "이미 그의 안식에 들어간 자는 하나님이 자기의 일을 쉬심과 같이 그도 자기의 일을 쉬느니라"
+            ]
+        ],
+        "background": "히브리서는 신앙 때문에 고난을 겪으며 지쳐 가던 그리스도인들에게 쓰인 편지입니다. 저자는 광야에서 불순종하여 가나안의 안식에 들어가지 못한 이스라엘을 예로 들며(히 3:16-19), 하나님이 약속하신 참된 안식이 아직 남아 있다고 말합니다.",
+        "interpretation": "세 번째 비둘기는 다시 돌아오지 않았습니다(창 8:12). 하나님이 머물 땅을 마련하셨기 때문입니다. 이 땅에서 우리는 여전히 이삿짐을 싸고 흔들리는 시간을 지날 수 있습니다. 그러나 언젠가 다시 돌아올 필요가 없는 날, 하나님이 마련하신 영원한 안식에 이를 것입니다. \"안식할 때가 하나님의 백성에게 남아 있도다.\"\n\n지금은 대강절 둘째 주입니다. 세례 요한의 아버지 사가랴는 예수님이 오시기 직전에 \"그 거룩한 언약을 기억하셨으니\"(눅 1:72) 하고 노래했습니다. 노아를 기억하신 하나님이 말씀대로 마침내 아들을 보내셨습니다. 성탄은 하나님이 우리를 기억하신 날입니다. 우리는 그 그리스도 안에서 이미 쉼을 얻었고, 다시 오실 주님을 기다리며 완전한 안식을 바라봅니다.",
+        "illustration": "긴 여행에서 돌아와 내 집 현관문을 열 때의 안도감을 떠올려 보십시오. 여행지의 숙소가 아무리 좋아도 그곳은 잠시 머무는 곳이었습니다. 신발을 벗고 \"이제 집이다\" 하는 그 순간의 쉼이 있습니다. 성도에게는 그런 집이 하나님 안에 마련되어 있습니다.",
+        "question": "나는 이 땅의 형편이 나아지는 것만 기다리고 있습니까, 아니면 하나님이 마련하신 영원한 안식을 바라보고 있습니까?",
+        "summary": "하나님은 언약을 기억하셔서 아들을 보내셨습니다. 그 그리스도 안에서 우리는 쉼을 얻었고, 남아 있는 완전한 안식을 바라보며 다시 오실 주님을 기다립니다.",
+        "action": "이번 주 매일 저녁 하나님이 나를 기억하셨다는 증거 하나를 찾아 보기로 했습니다(무사히 눈을 뜬 아침, 아이의 웃음, 누군가의 안부 문자). 오늘은 한 주 동안 찾은 \"감람나무 잎\"들을 떠올려 보고 감사 기도를 드리십시오.",
+        "prayer": "언약을 기억하시고 아들을 보내신 하나님, 성탄을 기다리는 이 대강절에 저를 기억하신 사랑을 다시 봅니다. 이 땅에서 흔들리는 날에도 주님 품 안에 머물며, 남아 있는 안식을 바라보게 하소서."
+    }
+];
+
+        let currentDayIndex = 0;
+        const homeView = document.getElementById('home-view');
+        const dailyView = document.getElementById('daily-view');
+        const dayList = document.getElementById('day-list');
+
+        let currentSlide = 1;
+        const totalSlides = 20;
+
+        function updateSlide() {
+            const img = document.getElementById('slide-image');
+            img.style.opacity = '0.3';
+            setTimeout(() => {
+                img.src = `slide${currentSlide}.png`;
+                img.style.opacity = '1';
+            }, 150);
+            document.getElementById('slide-counter').innerText = `${currentSlide} / ${totalSlides}`;
+        }
+
+        function prevSlide() {
+            currentSlide--;
+            if (currentSlide < 1) currentSlide = totalSlides;
+            updateSlide();
+        }
+
+        function nextSlide() {
+            currentSlide++;
+            if (currentSlide > totalSlides) currentSlide = 1;
+            updateSlide();
+        }
+
+        function initApp() {
+            const completedDays = JSON.parse(localStorage.getItem(DEVOTION_KEY) || '[]');
+            dayList.innerHTML = '';
+
+            devotionals.forEach((dev, index) => {
+                const isCompleted = completedDays.includes(index);
+                const bgClass = isCompleted ? 'bg-stone-50 border-stone-200' : 'bg-white border-stone-200 hover:border-emerald-400';
+                const textClass = isCompleted ? 'text-stone-400' : 'text-stone-800';
+                const checkIcon = isCompleted ? '<i class="fas fa-check-circle text-emerald-500 text-xl"></i>' : '<i class="far fa-circle text-stone-300 text-xl group-hover:text-emerald-400"></i>';
+
+                const card = document.createElement('div');
+                card.className = `group p-4 rounded-xl border cursor-pointer transition-all card-shadow flex items-center justify-between ${bgClass}`;
+                card.onclick = () => openDaily(index);
+                card.innerHTML = `
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-full ${isCompleted ? 'bg-stone-200' : 'wood-gradient'} text-white flex items-center justify-center font-bold shadow-sm flex-shrink-0">
+                            ${dev.day}
+                        </div>
+                        <div>
+                            <h3 class="font-bold ${textClass} text-base sm:text-lg mb-1">${dev.title}</h3>
+                            <p class="text-xs ${isCompleted ? 'text-stone-400' : 'text-stone-500'} font-medium"><i class="fas fa-bible mr-1"></i> ${dev.passageRef}</p>
+                        </div>
+                    </div>
+                    <div>${checkIcon}</div>
+                `;
+                dayList.appendChild(card);
+            });
+        }
+
+        function openDaily(index) {
+            currentDayIndex = index;
+            const data = devotionals[index];
+            const completedDays = JSON.parse(localStorage.getItem(DEVOTION_KEY) || '[]');
+            const isCompleted = completedDays.includes(index);
+
+            const badgeText = data.day === '주일' ? '주일 묵상' : `${data.day}요일의 묵상`;
+            document.getElementById('daily-badge').innerText = badgeText;
+            document.getElementById('daily-title').innerText = data.title;
+            document.getElementById('daily-passage-ref').innerHTML = `<i class="fas fa-bible mr-1"></i> ${data.passageRef}`;
+            document.getElementById('daily-passage-text').innerHTML = data.passageVerses.map(([n, text]) =>
+                `<p><sup class="not-italic font-bold text-amber-700 mr-1">${n}</sup>${text}</p>`
+            ).join('');
+            document.getElementById('daily-background').innerText = data.background;
+            document.getElementById('daily-interpretation').innerText = data.interpretation;
+            document.getElementById('daily-illustration').innerText = data.illustration;
+            document.getElementById('daily-question').innerText = `"${data.question}"`;
+            document.getElementById('daily-summary').innerText = data.summary;
+            document.getElementById('daily-action').innerText = data.action;
+            document.getElementById('daily-prayer').innerText = data.prayer;
+
+            const btnComplete = document.getElementById('btn-complete');
+            if(isCompleted) {
+                btnComplete.innerHTML = '<i class="fas fa-check"></i> 완료된 묵상입니다';
+                btnComplete.className = "w-full py-4 rounded-xl font-bold text-lg transition-all flex items-center justify-center gap-2 bg-stone-200 text-stone-500 cursor-not-allowed";
+                btnComplete.disabled = true;
+            } else {
+                btnComplete.innerHTML = '<i class="fas fa-check-circle"></i> 오늘의 묵상 완료하기';
+                btnComplete.className = "w-full py-4 rounded-xl font-bold text-lg transition-all shadow-md flex items-center justify-center gap-2 emerald-gradient text-white hover:opacity-90";
+                btnComplete.disabled = false;
+            }
+
+            homeView.classList.add('hidden');
+            dailyView.classList.remove('hidden');
+            window.scrollTo(0, 0);
+        }
+
+        function goHome() {
+            dailyView.classList.add('hidden');
+            homeView.classList.remove('hidden');
+            initApp();
+            window.scrollTo(0, 0);
+        }
+
+        function markAsCompleted() {
+            const completedDays = JSON.parse(localStorage.getItem(DEVOTION_KEY) || '[]');
+            if (!completedDays.includes(currentDayIndex)) {
+                completedDays.push(currentDayIndex);
+                localStorage.setItem(DEVOTION_KEY, JSON.stringify(completedDays));
+            }
+            goHome();
+        }
+
+        document.addEventListener('DOMContentLoaded', initApp);
+    </script>
+</body>
+</html>
